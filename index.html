@@ -1,13 +1,65 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>jasmine-components</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dar Medina</title>
+
+  <style>
+    body {
+      background: #1a0e08;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: sans-serif;
+    }
+
+    .chat {
+      width: 350px;
+      height: 600px;
+      background: #111;
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .messages {
+      flex: 1;
+      padding: 10px;
+      overflow-y: auto;
+    }
+
+    li {
+      margin: 8px 0;
+      padding: 10px;
+      border-radius: 10px;
+      max-width: 70%;
+    }
+
+    .user {
+      background: #e19f25;
+      align-self: flex-end;
+      color: white;
+    }
+
+    .bot {
+      background: #2a1a08;
+      color: #f0d5a0;
+    }
+
+    form {
+      display: flex;
+      padding: 10px;
+    }
+
+    input {
+      flex: 1;
+      padding: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <x-chat></x-chat>
+  <script type="module" src="./main.js"></script>
+</body>
 </html>
